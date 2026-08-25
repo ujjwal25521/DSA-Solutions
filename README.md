@@ -19,6 +19,7 @@ My DSA practice solutions from LeetCode and Codeforces
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0008-string-to-integer-atoi](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0013-roman-to-integer](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0067-add-binary](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0067-add-binary/) | Easy |
 ## Sliding Window
