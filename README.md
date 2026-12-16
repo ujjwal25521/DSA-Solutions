@@ -7,6 +7,7 @@ My DSA practice solutions from LeetCode and Codeforces
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0001-two-sum/) | Easy |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ujjwal25521/DSA-Solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -72,4 +73,8 @@ My DSA practice solutions from LeetCode and Codeforces
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0067-add-binary/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ujjwal25521/DSA-Solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 <!---LeetCode Topics End-->
