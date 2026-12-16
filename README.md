@@ -7,6 +7,7 @@ My DSA practice solutions from LeetCode and Codeforces
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ujjwal25521/DSA-Solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -76,5 +77,6 @@ My DSA practice solutions from LeetCode and Codeforces
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0875-koko-eating-bananas](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ujjwal25521/DSA-Solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 <!---LeetCode Topics End-->
