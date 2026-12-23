@@ -7,6 +7,7 @@ My DSA practice solutions from LeetCode and Codeforces
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0118-pascals-triangle](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0118-pascals-triangle/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ujjwal25521/DSA-Solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 ## Hash Table
@@ -84,6 +85,7 @@ My DSA practice solutions from LeetCode and Codeforces
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0070-climbing-stairs/) | Easy |
+| [0118-pascals-triangle](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0118-pascals-triangle/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
