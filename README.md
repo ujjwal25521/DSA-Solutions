@@ -57,6 +57,7 @@ My DSA practice solutions from LeetCode and Codeforces
 | [0013-roman-to-integer](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0050-powx-n/) | Medium |
 | [0067-add-binary](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0067-add-binary/) | Easy |
+| [0070-climbing-stairs](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0070-climbing-stairs/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,4 +80,12 @@ My DSA practice solutions from LeetCode and Codeforces
 | ------- | ------- |
 | [0875-koko-eating-bananas](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ujjwal25521/DSA-Solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0070-climbing-stairs/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
