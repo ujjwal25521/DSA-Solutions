@@ -8,6 +8,7 @@ My DSA practice solutions from LeetCode and Codeforces
 | ------- | ------- |
 | [0001-two-sum](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0118-pascals-triangle](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0118-pascals-triangle/) | Easy |
+| [0283-move-zeroes](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ujjwal25521/DSA-Solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
@@ -47,6 +48,7 @@ My DSA practice solutions from LeetCode and Codeforces
 | [0142-linked-list-cycle-ii](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0283-move-zeroes](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/ujjwal25521/DSA-Solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ujjwal25521/DSA-Solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Floyd's Cycle Finding Algorithm
